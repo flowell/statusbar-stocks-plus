@@ -388,7 +388,7 @@ public class StocksWidgetFactory implements StatusBarWidgetFactory {
             int y = UIUtil.getStringY(s, bounds, g2);
 
             Color foreground;
-            foreground = JBUI.CurrentTheme.StatusBar.Widget.FOREGROUND;
+            foreground = getForeground();
             var suffix = " ";
             if (appSettingsState.percentVisible) {
                 suffix = "% ";
